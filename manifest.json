@@ -1,0 +1,1 @@
+{"name": "PIVO", "short_name": "PIVO", "description": "One POS, Every Business", "start_url": "./index.html", "display": "standalone", "background_color": "#ffffff", "theme_color": "#0a4dff", "icons": [{"src": "assets/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any"}]}

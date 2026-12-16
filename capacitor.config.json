@@ -1,0 +1,8 @@
+{
+  "appId": "com.ginting.pivo",
+  "appName": "PIVO",
+  "webDir": "www",
+  "server": {
+    "androidScheme": "https"
+  }
+}

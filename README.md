@@ -17,6 +17,8 @@ Semua data tersimpan di perangkat (IndexedDB). Tanpa server, tanpa library, tanp
 - Void/retur dengan PIN pemilik + log aktivitas; status verifikasi untuk QRIS/Transfer
 - Laporan harian/mingguan/bulanan/tahunan ke Excel (.xlsx); kirim via menu bagikan/email
 - Foodcourt: tenant, aturan porsi, sewa, setoran per tenant, Excel per tenant
+- Profil usaha (nama, alamat, telepon, sosmed, pesan struk) dan upload logo otomatis hitam-putih, tampil di struk
+- Tarif sewa tenant bisa diatur (Atur > Ubah profil & pengaturan)
 - Backup/restore JSON
 
 ## Catatan

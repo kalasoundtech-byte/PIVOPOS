@@ -19,6 +19,9 @@ Semua data tersimpan di perangkat (IndexedDB). Tanpa server, tanpa library, tanp
 - Foodcourt: tenant, aturan porsi, sewa, setoran per tenant, Excel per tenant
 - Profil usaha (nama, alamat, telepon, sosmed, pesan struk) dan upload logo otomatis hitam-putih, tampil di struk
 - Tarif sewa tenant bisa diatur (Atur > Ubah profil & pengaturan)
+- Laporan per shift; PIN owner 6 angka, kasir 4 angka (terkunci 5 menit setelah 5x salah)
+- Ukuran kertas struk 58/80 mm/A4 + cetak tes; logo menyesuaikan lebar kertas
+- Belanja (menambah stok & HPP barang jadi), hitung HPP resep, biaya sekali bayar dan rutin dengan kategori sendiri, ubah nama tenant
 - Backup/restore JSON
 
 ## Catatan
